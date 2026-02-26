@@ -1,0 +1,29 @@
+2026-02-21 13:07:22,256 - INFO - Job started
+2026-02-21 13:07:22,270 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-21 13:07:22,295 - INFO - Data loaded: 10000 rows
+2026-02-21 13:07:22,297 - INFO - Rolling mean calculated with window=5
+2026-02-21 13:07:22,298 - INFO - Signals generated
+2026-02-21 13:07:22,299 - INFO - Metrics: signal_rate=0.503, rows_processed=10000
+2026-02-21 13:07:22,299 - INFO - Job completed successfully in 42ms
+2026-02-26 13:07:14,566 - INFO - Job started
+2026-02-26 13:07:14,580 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:07:14,580 - ERROR - Input file not found
+2026-02-26 13:07:36,346 - INFO - Job started
+2026-02-26 13:07:36,346 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:07:36,378 - ERROR - Missing required column: close
+2026-02-26 13:10:30,965 - INFO - Job started
+2026-02-26 13:10:30,965 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:10:30,982 - ERROR - Missing required column: close
+2026-02-26 13:19:04,809 - INFO - Job started
+2026-02-26 13:19:04,810 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:19:04,840 - ERROR - Missing required column: close
+2026-02-26 13:21:36,883 - INFO - Job started
+2026-02-26 13:21:36,886 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:21:36,910 - ERROR - Missing required column: close | Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-02-26 13:22:47,950 - INFO - Job started
+2026-02-26 13:22:47,950 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 13:22:48,014 - INFO - Data loaded: 10000 rows
+2026-02-26 13:22:48,015 - INFO - Rolling mean calculated with window=5
+2026-02-26 13:22:48,015 - INFO - Signals generated
+2026-02-26 13:22:48,015 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-26 13:22:48,015 - INFO - Job completed successfully in 65ms
